@@ -1,0 +1,289 @@
+2025-07-27 01:34:04,732 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-07-27 01:34:04,733 WARN No file matches via include "/app/supervisor/supervisor.d/*.ini"
+2025-07-27 01:34:05,825 INFO RPC interface 'supervisor' initialized
+2025-07-27 01:34:05,827 INFO RPC interface 'supervisor' initialized
+2025-07-27 01:34:05,827 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2025-07-27 01:34:05,828 INFO supervisord started with pid 1
+2025-07-27 01:50:15,398 WARN received SIGTERM indicating exit request
+2025-07-27 01:50:15,676 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-07-27 01:50:15,676 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-07-27 01:50:16,764 INFO RPC interface 'supervisor' initialized
+2025-07-27 01:50:16,767 INFO supervisord started with pid 1
+2025-07-27 01:50:17,776 INFO spawned: 'api' with pid 7
+2025-07-27 01:50:19,122 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-07-27 01:57:18,723 WARN received SIGTERM indicating exit request
+2025-07-27 01:57:18,723 INFO waiting for api to die
+2025-07-27 01:57:18,903 INFO stopped: api (exit status 0)
+2025-07-27 01:57:18,903 INFO reaped unknown pid 8 (exit status 0)
+2025-07-27 01:57:19,187 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-07-27 01:57:19,187 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-07-27 01:57:19,206 INFO RPC interface 'supervisor' initialized
+2025-07-27 01:57:19,206 INFO supervisord started with pid 1
+2025-07-27 01:57:20,215 INFO spawned: 'api' with pid 7
+2025-07-27 01:57:21,465 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-07-27 03:31:49,092 WARN received SIGTERM indicating exit request
+2025-07-27 03:31:49,094 INFO waiting for api to die
+2025-07-27 03:31:52,106 INFO waiting for api to die
+2025-07-27 03:31:55,117 INFO waiting for api to die
+2025-07-27 03:31:58,122 INFO waiting for api to die
+2025-08-01 10:23:03,716 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-01 10:23:03,716 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-08-01 10:23:04,810 INFO RPC interface 'supervisor' initialized
+2025-08-01 10:23:04,812 INFO supervisord started with pid 1
+2025-08-01 10:23:05,816 INFO spawned: 'api' with pid 7
+2025-08-01 10:23:07,153 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-01 12:01:05,328 WARN received SIGTERM indicating exit request
+2025-08-01 12:01:05,332 INFO waiting for api to die
+2025-08-01 12:01:08,341 INFO waiting for api to die
+2025-08-01 12:01:11,349 INFO waiting for api to die
+2025-08-01 12:01:14,356 INFO waiting for api to die
+2025-08-02 03:05:56,020 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-08-02 03:05:56,020 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-08-02 03:05:56,080 INFO RPC interface 'supervisor' initialized
+2025-08-02 03:05:56,081 INFO supervisord started with pid 1
+2025-08-02 03:05:56,083 INFO spawned: 'api' with pid 7
+2025-08-02 03:05:57,463 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-08-02 11:30:04,617 WARN received SIGTERM indicating exit request
+2025-08-02 11:30:04,620 INFO waiting for api to die
+2025-08-02 11:30:07,636 INFO waiting for api to die
+2025-08-02 11:30:10,653 INFO waiting for api to die
+2025-08-02 11:30:13,671 INFO waiting for api to die
+2025-09-02 06:28:06,179 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-02 06:28:06,180 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-02 06:28:07,249 INFO RPC interface 'supervisor' initialized
+2025-09-02 06:28:07,251 INFO supervisord started with pid 1
+2025-09-02 06:28:08,256 INFO spawned: 'api' with pid 7
+2025-09-02 06:28:09,571 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 08:03:56,893 WARN received SIGTERM indicating exit request
+2025-09-02 08:03:56,897 INFO waiting for api to die
+2025-09-02 08:03:59,910 INFO waiting for api to die
+2025-09-02 08:04:02,925 INFO waiting for api to die
+2025-09-02 08:04:05,942 INFO waiting for api to die
+2025-09-02 08:04:10,346 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-02 08:04:10,346 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-02 08:04:11,448 INFO RPC interface 'supervisor' initialized
+2025-09-02 08:04:11,451 INFO supervisord started with pid 1
+2025-09-02 08:04:12,461 INFO spawned: 'api' with pid 7
+2025-09-02 08:04:13,724 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 08:47:58,342 WARN received SIGTERM indicating exit request
+2025-09-02 08:47:58,346 INFO waiting for api to die
+2025-09-02 08:48:01,360 INFO waiting for api to die
+2025-09-02 08:48:04,374 INFO waiting for api to die
+2025-09-02 08:48:07,386 INFO waiting for api to die
+2025-09-02 08:48:10,820 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-02 08:48:10,820 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-02 08:48:10,834 INFO RPC interface 'supervisor' initialized
+2025-09-02 08:48:10,835 INFO supervisord started with pid 1
+2025-09-02 08:48:11,840 INFO spawned: 'api' with pid 7
+2025-09-02 08:48:13,093 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 10:48:56,422 WARN received SIGTERM indicating exit request
+2025-09-02 10:48:56,425 INFO waiting for api to die
+2025-09-02 10:48:59,438 INFO waiting for api to die
+2025-09-02 10:49:02,454 INFO waiting for api to die
+2025-09-02 10:49:05,470 INFO waiting for api to die
+2025-09-02 10:49:10,377 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-02 10:49:10,377 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-02 10:49:11,429 INFO RPC interface 'supervisor' initialized
+2025-09-02 10:49:11,431 INFO supervisord started with pid 1
+2025-09-02 10:49:12,438 INFO spawned: 'api' with pid 6
+2025-09-02 10:49:13,699 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 10:59:10,704 INFO exited: api (exit status 1; not expected)
+2025-09-02 10:59:10,705 INFO reaped unknown pid 7 (exit status 0)
+2025-09-02 10:59:11,716 INFO spawned: 'api' with pid 9
+2025-09-02 10:59:12,977 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 11:03:10,559 INFO exited: api (exit status 1; not expected)
+2025-09-02 11:03:10,560 INFO reaped unknown pid 10 (exit status 0)
+2025-09-02 11:03:11,570 INFO spawned: 'api' with pid 12
+2025-09-02 11:03:12,830 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 11:09:10,601 INFO exited: api (exit status 1; not expected)
+2025-09-02 11:09:10,601 INFO reaped unknown pid 13 (exit status 0)
+2025-09-02 11:09:11,614 INFO spawned: 'api' with pid 16
+2025-09-02 11:09:12,872 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 11:25:10,720 INFO exited: api (exit status 1; not expected)
+2025-09-02 11:25:10,720 INFO reaped unknown pid 17 (exit status 0)
+2025-09-02 11:25:11,733 INFO spawned: 'api' with pid 19
+2025-09-02 11:25:12,987 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 11:26:15,251 WARN received SIGTERM indicating exit request
+2025-09-02 11:26:15,254 INFO waiting for api to die
+2025-09-02 11:26:15,440 INFO stopped: api (exit status 0)
+2025-09-02 11:26:15,440 INFO reaped unknown pid 20 (exit status 0)
+2025-09-02 11:26:24,436 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-02 11:26:24,437 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-02 11:26:24,448 INFO RPC interface 'supervisor' initialized
+2025-09-02 11:26:24,449 INFO supervisord started with pid 1
+2025-09-02 11:26:25,455 INFO spawned: 'api' with pid 7
+2025-09-02 11:26:26,710 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 11:52:39,027 WARN received SIGTERM indicating exit request
+2025-09-02 11:52:39,028 INFO waiting for api to die
+2025-09-02 11:52:39,100 INFO stopped: api (exit status 0)
+2025-09-02 11:52:39,100 INFO reaped unknown pid 8 (exit status 0)
+2025-09-02 11:52:41,059 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-02 11:52:41,059 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-02 11:52:42,118 INFO RPC interface 'supervisor' initialized
+2025-09-02 11:52:42,120 INFO supervisord started with pid 1
+2025-09-02 11:52:43,125 INFO spawned: 'api' with pid 6
+2025-09-02 11:52:44,379 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-02 12:02:15,724 WARN received SIGTERM indicating exit request
+2025-09-02 12:02:15,725 INFO waiting for api to die
+2025-09-02 12:02:15,738 INFO stopped: api (exit status 0)
+2025-09-02 12:02:15,738 INFO reaped unknown pid 7 (exit status 0)
+2025-09-03 00:36:07,848 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-03 00:36:07,849 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-03 00:36:08,925 INFO RPC interface 'supervisor' initialized
+2025-09-03 00:36:08,928 INFO supervisord started with pid 1
+2025-09-03 00:36:09,934 INFO spawned: 'api' with pid 7
+2025-09-03 00:36:11,259 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 01:36:55,449 WARN received SIGTERM indicating exit request
+2025-09-03 01:36:55,450 INFO waiting for api to die
+2025-09-03 01:36:55,462 INFO stopped: api (exit status 0)
+2025-09-03 01:36:55,462 INFO reaped unknown pid 8 (exit status 0)
+2025-09-03 07:53:13,831 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-03 07:53:13,832 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-03 07:53:14,909 INFO RPC interface 'supervisor' initialized
+2025-09-03 07:53:14,910 INFO supervisord started with pid 1
+2025-09-03 07:53:15,913 INFO spawned: 'api' with pid 7
+2025-09-03 07:53:17,306 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 07:55:14,054 INFO exited: api (exit status 1; not expected)
+2025-09-03 07:55:14,055 INFO reaped unknown pid 8 (exit status 0)
+2025-09-03 07:55:15,059 INFO spawned: 'api' with pid 10
+2025-09-03 07:55:16,285 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 07:58:14,129 INFO exited: api (exit status 1; not expected)
+2025-09-03 07:58:14,130 INFO reaped unknown pid 11 (exit status 0)
+2025-09-03 07:58:15,134 INFO spawned: 'api' with pid 14
+2025-09-03 07:58:16,346 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 08:19:35,158 WARN received SIGTERM indicating exit request
+2025-09-03 08:19:35,161 INFO waiting for api to die
+2025-09-03 08:19:35,193 INFO stopped: api (exit status 0)
+2025-09-03 08:19:35,193 INFO reaped unknown pid 15 (exit status 0)
+2025-09-03 08:19:50,479 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-03 08:19:50,480 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-03 08:19:50,488 INFO RPC interface 'supervisor' initialized
+2025-09-03 08:19:50,488 INFO supervisord started with pid 1
+2025-09-03 08:19:51,494 INFO spawned: 'api' with pid 7
+2025-09-03 08:19:52,734 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 08:24:05,780 WARN received SIGTERM indicating exit request
+2025-09-03 08:24:05,781 INFO waiting for api to die
+2025-09-03 08:24:05,794 INFO stopped: api (exit status 0)
+2025-09-03 08:24:05,794 INFO reaped unknown pid 8 (exit status 0)
+2025-09-03 09:03:50,374 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-03 09:03:50,375 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-03 09:03:51,473 INFO RPC interface 'supervisor' initialized
+2025-09-03 09:03:51,475 INFO supervisord started with pid 1
+2025-09-03 09:03:52,481 INFO spawned: 'api' with pid 7
+2025-09-03 09:03:53,873 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 09:05:50,623 INFO exited: api (exit status 1; not expected)
+2025-09-03 09:05:50,624 INFO reaped unknown pid 8 (exit status 0)
+2025-09-03 09:05:51,632 INFO spawned: 'api' with pid 10
+2025-09-03 09:05:52,863 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 09:09:50,576 INFO exited: api (exit status 1; not expected)
+2025-09-03 09:09:50,577 INFO reaped unknown pid 11 (exit status 0)
+2025-09-03 09:09:51,588 INFO spawned: 'api' with pid 13
+2025-09-03 09:09:52,825 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 09:34:50,687 INFO exited: api (exit status 1; not expected)
+2025-09-03 09:34:50,687 INFO reaped unknown pid 14 (exit status 0)
+2025-09-03 09:34:51,696 INFO spawned: 'api' with pid 17
+2025-09-03 09:34:52,935 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 09:41:50,687 INFO exited: api (exit status 1; not expected)
+2025-09-03 09:41:50,689 INFO reaped unknown pid 18 (exit status 0)
+2025-09-03 09:41:51,697 INFO spawned: 'api' with pid 20
+2025-09-03 09:41:52,941 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 10:02:00,990 WARN received SIGTERM indicating exit request
+2025-09-03 10:02:00,994 INFO waiting for api to die
+2025-09-03 10:02:04,010 INFO waiting for api to die
+2025-09-03 10:02:07,029 INFO waiting for api to die
+2025-09-03 10:02:15,782 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-03 10:02:15,782 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-03 10:02:16,852 INFO RPC interface 'supervisor' initialized
+2025-09-03 10:02:16,855 INFO supervisord started with pid 1
+2025-09-03 10:02:17,864 INFO spawned: 'api' with pid 7
+2025-09-03 10:02:19,118 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 10:20:05,589 WARN received SIGTERM indicating exit request
+2025-09-03 10:20:05,596 INFO waiting for api to die
+2025-09-03 10:20:08,609 INFO waiting for api to die
+2025-09-03 10:20:11,628 INFO waiting for api to die
+2025-09-03 10:20:14,644 INFO waiting for api to die
+2025-09-03 10:20:19,199 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-03 10:20:19,199 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-03 10:20:20,279 INFO RPC interface 'supervisor' initialized
+2025-09-03 10:20:20,282 INFO supervisord started with pid 1
+2025-09-03 10:20:21,288 INFO spawned: 'api' with pid 7
+2025-09-03 10:20:22,561 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-03 12:21:02,196 WARN received SIGTERM indicating exit request
+2025-09-03 12:21:02,199 INFO waiting for api to die
+2025-09-03 12:21:05,214 INFO waiting for api to die
+2025-09-03 12:21:08,228 INFO waiting for api to die
+2025-09-03 12:21:11,244 INFO waiting for api to die
+2025-09-04 06:43:19,040 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-04 06:43:19,040 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-04 06:43:20,104 INFO RPC interface 'supervisor' initialized
+2025-09-04 06:43:20,108 INFO supervisord started with pid 1
+2025-09-04 06:43:21,114 INFO spawned: 'api' with pid 7
+2025-09-04 06:43:22,365 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 07:24:19,261 INFO exited: api (exit status 1; not expected)
+2025-09-04 07:24:19,262 INFO reaped unknown pid 8 (exit status 0)
+2025-09-04 07:24:20,273 INFO spawned: 'api' with pid 16
+2025-09-04 07:24:21,524 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 07:54:19,360 INFO exited: api (exit status 1; not expected)
+2025-09-04 07:54:19,360 INFO reaped unknown pid 17 (exit status 0)
+2025-09-04 07:54:20,364 INFO spawned: 'api' with pid 25
+2025-09-04 07:54:21,601 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 08:01:33,134 WARN received SIGTERM indicating exit request
+2025-09-04 08:01:33,135 INFO waiting for api to die
+2025-09-04 08:01:33,244 INFO stopped: api (exit status 0)
+2025-09-04 08:01:33,244 INFO reaped unknown pid 26 (exit status 0)
+2025-09-04 08:01:56,130 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-04 08:01:56,130 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-04 08:01:57,225 INFO RPC interface 'supervisor' initialized
+2025-09-04 08:01:57,227 INFO supervisord started with pid 1
+2025-09-04 08:01:58,237 INFO spawned: 'api' with pid 7
+2025-09-04 08:01:59,480 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 08:12:56,299 INFO exited: api (exit status 1; not expected)
+2025-09-04 08:12:56,300 INFO reaped unknown pid 8 (exit status 0)
+2025-09-04 08:12:57,309 INFO spawned: 'api' with pid 11
+2025-09-04 08:12:58,553 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 08:36:59,681 WARN received SIGTERM indicating exit request
+2025-09-04 08:36:59,682 INFO waiting for api to die
+2025-09-04 08:36:59,696 INFO stopped: api (exit status 0)
+2025-09-04 08:36:59,696 INFO reaped unknown pid 12 (exit status 0)
+2025-09-04 08:37:00,128 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-04 08:37:00,128 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-04 08:37:00,142 INFO RPC interface 'supervisor' initialized
+2025-09-04 08:37:00,142 INFO supervisord started with pid 1
+2025-09-04 08:37:01,149 INFO spawned: 'api' with pid 7
+2025-09-04 08:37:02,378 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 08:53:52,810 WARN received SIGTERM indicating exit request
+2025-09-04 08:53:52,810 INFO waiting for api to die
+2025-09-04 08:53:52,979 INFO stopped: api (exit status 0)
+2025-09-04 08:53:52,979 INFO reaped unknown pid 8 (exit status 0)
+2025-09-04 08:53:53,346 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-04 08:53:53,346 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-04 08:53:53,363 INFO RPC interface 'supervisor' initialized
+2025-09-04 08:53:53,363 INFO supervisord started with pid 1
+2025-09-04 08:53:54,369 INFO spawned: 'api' with pid 7
+2025-09-04 08:53:55,548 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 09:28:49,607 WARN received SIGTERM indicating exit request
+2025-09-04 09:28:49,609 INFO waiting for api to die
+2025-09-04 09:28:49,911 INFO stopped: api (exit status 0)
+2025-09-04 09:28:49,912 INFO reaped unknown pid 8 (exit status 0)
+2025-09-04 09:28:50,242 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-04 09:28:50,242 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-04 09:28:51,303 INFO RPC interface 'supervisor' initialized
+2025-09-04 09:28:51,305 INFO supervisord started with pid 1
+2025-09-04 09:28:52,315 INFO spawned: 'api' with pid 7
+2025-09-04 09:28:53,498 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 10:36:01,800 WARN received SIGTERM indicating exit request
+2025-09-04 10:36:01,803 INFO waiting for api to die
+2025-09-04 10:36:04,817 INFO waiting for api to die
+2025-09-04 10:36:07,833 INFO waiting for api to die
+2025-09-04 10:36:10,847 INFO waiting for api to die
+2025-09-04 10:36:12,145 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-09-04 10:36:12,145 INFO Included extra file "/app/supervisor/supervisor.d/fastapi.ini" during parsing
+2025-09-04 10:36:13,201 INFO RPC interface 'supervisor' initialized
+2025-09-04 10:36:13,202 INFO supervisord started with pid 1
+2025-09-04 10:36:14,213 INFO spawned: 'api' with pid 7
+2025-09-04 10:36:15,401 INFO success: api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-04 12:05:41,976 WARN received SIGTERM indicating exit request
+2025-09-04 12:05:41,978 INFO waiting for api to die
+2025-09-04 12:05:44,995 INFO waiting for api to die
+2025-09-04 12:05:48,007 INFO waiting for api to die
+2025-09-04 12:05:51,026 INFO waiting for api to die
